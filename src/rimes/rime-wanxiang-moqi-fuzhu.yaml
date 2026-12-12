@@ -1,0 +1,24 @@
+id: rime-wanxiang-moqi-fuzhu
+name: 万象拼音-墨奇辅助
+author: amzxyz
+description: 万象拼音——基于深度优化的词库和语法模型
+type: remote
+tags:
+- 拼音
+- 双拼
+homepage: https://github.com/amzxyz/rime-wanxiang
+appVersion: '>=2.4.0'
+currentVersion: v18.3.0
+versions:
+- version: v18.3.0
+  date: '2026-12-12'
+  changelog: '- 特征词汇迁移到模型缩减词库尺寸,模型进一步净化缩减到380M 
+    '
+  downloadUrl:
+  - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.3.0/rime-wanxiang-moqi-fuzhu.zip
+    sha256: 5d70d20456a2b8684ced14479029d1c8f76e2fe2fdf703a3e8c004cbf2cc7225
+    size: 30 MB
+  - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
+    sha256: ""
+    size: 380 MB
+    sizeBytes: 398458880
