@@ -1,7 +1,7 @@
 # Xime 输入方案子索引
 # ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
 index_version: 1
-updated_at: '2026-12-02'
+updated_at: '2026-12-12'
 schemas:
 - id: builtin
   name: 默认方案
@@ -204,20 +204,92 @@ schemas:
   - 双拼
   homepage: https://github.com/amzxyz/rime-wanxiang
   appVersion: '>=2.4.0'
-  currentVersion: v18.1.4
+  currentVersion: v18.3.0
   versions:
-  - version: v18.1.4
-    date: '2026-10-17'
-    changelog: '- 特征词汇迁移到模型缩减词库尺寸,模型进一步净化缩减到380M '
+  - version: v18.3.0
+    date: '2026-12-12'
+    changelog: '- 纯lua构建的自学习上下文联想与弹出式预测候选'
     downloadUrl:
-    - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.1.4/rime-wanxiang-base.zip
-      sha256: d12f648327b0eb16c7cfca4ffd010885fc850773fcf7eb81090e2414b6ac9a3e
-      size: 24.4 MB
-      sizeBytes: 25586596
+    - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.3.0/rime-wanxiang-base.zip
+      sha256: b27218b5f5a417c5f18324d0a02f94e9b51aa9069564c400f435e07077febf9a
+      size: 24.9 MB
+      sizeBytes: 26090284
     - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
       sha256: ''
-      size: 372.7 MB
-      sizeBytes: 390786092
+      size: 366.1 MB
+      sizeBytes: 383928364
+- id: rime-wanxiang-flypy-fuzhu
+  name: 万象拼音-野鹤辅助
+  author: amzxyz
+  description: 万象拼音——基于深度优化的词库和语法模型
+  type: remote
+  tags:
+  - 拼音
+  - 双拼
+  homepage: https://github.com/amzxyz/rime-wanxiang
+  appVersion: '>=2.4.0'
+  currentVersion: v18.3.0
+  versions:
+  - version: v18.3.0
+    date: '2026-12-12'
+    changelog: '- 特征词汇迁移到模型缩减词库尺寸,模型进一步净化缩减到380M '
+    downloadUrl:
+    - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.3.0/rime-wanxiang-flypy-fuzhu.zip
+      sha256: 682dc3eac0caa83c92acccf15728613d22ece00448ff28eea846feac7ac1d3d3
+      size: 28.9 MB
+      sizeBytes: 30291570
+    - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
+      sha256: ''
+      size: 366.1 MB
+      sizeBytes: 383928364
+- id: rime-wanxiang-moqi-fuzhu
+  name: 万象拼音-墨奇辅助
+  author: amzxyz
+  description: 万象拼音——基于深度优化的词库和语法模型
+  type: remote
+  tags:
+  - 拼音
+  - 双拼
+  homepage: https://github.com/amzxyz/rime-wanxiang
+  appVersion: '>=2.4.0'
+  currentVersion: v18.3.0
+  versions:
+  - version: v18.3.0
+    date: '2026-12-12'
+    changelog: '- 特征词汇迁移到模型缩减词库尺寸,模型进一步净化缩减到380M '
+    downloadUrl:
+    - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.3.0/rime-wanxiang-moqi-fuzhu.zip
+      sha256: 5d70d20456a2b8684ced14479029d1c8f76e2fe2fdf703a3e8c004cbf2cc7225
+      size: 29.0 MB
+      sizeBytes: 30403783
+    - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
+      sha256: ''
+      size: 366.1 MB
+      sizeBytes: 383928364
+- id: rime-wanxiang-zrm-fuzhu
+  name: 万象拼音-自然码辅助
+  author: amzxyz
+  description: 万象拼音——基于深度优化的词库和语法模型
+  type: remote
+  tags:
+  - 拼音
+  - 双拼
+  homepage: https://github.com/amzxyz/rime-wanxiang
+  appVersion: '>=2.4.0'
+  currentVersion: v18.3.0
+  versions:
+  - version: v18.3.0
+    date: '2026-12-12'
+    changelog: '- 特征词汇迁移到模型缩减词库尺寸,模型进一步净化缩减到380M '
+    downloadUrl:
+    - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.3.0/rime-wanxiang-zrm-fuzhu.zip
+      sha256: 6039f29951864d3b4779060604bbed09a0398da5c8b075a06a600a32ef0524ca
+      size: 30.0 MB
+      sizeBytes: 31423536
+    - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
+      sha256: ''
+      size: 366.1 MB
+      sizeBytes: 383928364
 - id: rime-wbpy-full
   name: 曦码五笔拼音双拼14键17键18键方案库
   author: ximeiorg
