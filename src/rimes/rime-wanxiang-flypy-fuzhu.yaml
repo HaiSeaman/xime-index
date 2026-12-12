@@ -1,0 +1,24 @@
+id: rime-wanxiang-flypy-fuzhu
+name: 万象拼音-野鹤辅助
+author: amzxyz
+description: 万象拼音——基于深度优化的词库和语法模型
+type: remote
+tags:
+- 拼音
+- 双拼
+homepage: https://github.com/amzxyz/rime-wanxiang
+appVersion: '>=2.4.0'
+currentVersion: v18.3.0
+versions:
+- version: v18.3.0
+  date: '2026-12-12'
+  changelog: '- 特征词汇迁移到模型缩减词库尺寸,模型进一步净化缩减到380M 
+    '
+  downloadUrl:
+  - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.3.0/rime-wanxiang-flypy-fuzhu.zip
+    sha256: 682dc3eac0caa83c92acccf15728613d22ece00448ff28eea846feac7ac1d3d3
+    size: 30 MB
+  - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
+    sha256: ""
+    size: 380 MB
+    sizeBytes: 398458880
