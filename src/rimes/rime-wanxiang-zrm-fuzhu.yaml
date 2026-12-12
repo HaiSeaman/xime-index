@@ -1,5 +1,5 @@
-id: rime-wanxiang
-name: 万象拼音标准版
+id: rime-wanxiang-zrm-fuzhu
+name: 万象拼音-自然码辅助
 author: amzxyz
 description: 万象拼音——基于深度优化的词库和语法模型
 type: remote
@@ -12,12 +12,13 @@ currentVersion: v18.3.0
 versions:
 - version: v18.3.0
   date: '2026-12-12'
-  changelog: '- 纯lua构建的自学习上下文联想与弹出式预测候选'
+  changelog: '- 特征词汇迁移到模型缩减词库尺寸,模型进一步净化缩减到380M 
+    '
   downloadUrl:
-  - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.3.0/rime-wanxiang-base.zip
-    sha256: b27218b5f5a417c5f18324d0a02f94e9b51aa9069564c400f435e07077febf9a
-    size: 24.9 MB
+  - url: https://github.com/amzxyz/rime-wanxiang/releases/download/v18.3.0/rime-wanxiang-zrm-fuzhu.zip
+    sha256: 6039f29951864d3b4779060604bbed09a0398da5c8b075a06a600a32ef0524ca
+    size: 30 MB
   - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
     sha256: ""
     size: 380 MB
-    sizeBytes: 380071596
+    sizeBytes: 398458880
