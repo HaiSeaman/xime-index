@@ -8,13 +8,13 @@ tags:
 - 拼音
 homepage: https://github.com/kingzcheung/rime-wubi
 appVersion: '>=2.6.0'
-currentVersion: 2.1.2
+currentVersion: 2.2.5
 versions:
-- version: 2.2.1
-  date: '2026-11-02'
+- version: 2.2.5
+  date: '2026-12-18'
   changelog: '适配纠错功能，提供权重值'
   downloadUrl:
-  - url: https://github.com/kingzcheung/rime-wubi/releases/download/2.2.1/rime-wubi-2.2.1.zip
-    size: 5.4 MB
-    sizeBytes: 5650988
-    sha256: fe8374b5bc115e0df77e9bbbfc2a052d5e8f9fa7f8fc419ecd186048475ff621
+  - url: https://github.com/kingzcheung/rime-wubi/releases/download/2.2.5/rime-wubi-2.2.5.zip
+    size: 3 MB
+    sizeBytes: 3000000
+    sha256: 19c42dd4199aa6829bd6b0ab28edf5eff5e19e99d1bb8dca285829618af8c3cd

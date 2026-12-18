@@ -1,0 +1,20 @@
+id: wubipy
+name: 默认方案扩展版-五笔拼音方案
+author: 王永民（五笔发明者）、KyleBing（整理）、 Kor1（整理）
+description: 五笔字形 86 版，经典五笔输入方案,包括了拼音相关功能。
+type: built-in
+tags:
+- 五笔
+- 拼音
+homepage: https://github.com/kingzcheung/rime-wubi
+appVersion: '>=2.6.0'
+currentVersion: 2.2.5
+versions:
+- version: 2.2.5
+  date: '2026-11-02'
+  changelog: '适配纠错功能，提供权重值'
+  downloadUrl:
+  - url: https://github.com/kingzcheung/rime-wubi/releases/download/2.2.5/rime-wubi-2.2.5-extra.zip
+    size: 5.9.7 MB
+    sizeBytes: 5970988
+    sha256: fc673f8f6fd0a065a9be6164aa099e1ee9b7e630bb6de13b334974e9c51e8e45
