@@ -1,7 +1,7 @@
 # Xime 模型子索引（MNN 权重，App >= 3.6.0）
 # ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
 index_version: 1
-updated_at: '2026-12-18'
+updated_at: '2026-12-19'
 models:
 - id: ochwpro
   name: 手写模型
@@ -101,6 +101,38 @@ models:
       sha256: 996d4fbd347848584c4cf5671628dcc9ebd45dcd84d8ed4b79eee380df0d60f3
       size: 49.6 MB
       sizeBytes: 52019212
+- id: predictive-text-base-v3
+  name: 智能联想模型 base v3
+  author: Kor1
+  description: 整句长尾联想效果更好（模型更大，适合性能更好的设备）
+  category: prediction
+  size: 40.0 MB
+  type: remote
+  tags:
+  - 联想
+  - AI
+  - MNN
+  homepage: https://github.com/ximeiorg/predictive-text
+  appVersion: '>=3.6.0'
+  platforms:
+  - android
+  currentVersion: v3.0.0
+  versions:
+  - version: v3.0.0
+    date: '2026-12-19'
+    changelog: 整句长尾联想效果更好；日常口语候选更自然，模型容量更大
+    storageDir: ''
+    files:
+    - name: vocab.json
+      url: https://www.modelscope.cn/models/bikeand/predictive-text-base-v3/resolve/master/vocab.json
+      sha256: e4767b6a160e225a1941e7352067922d075b5aba525fd19c5d81ace781bf7461
+      size: 159.8 KB
+      sizeBytes: 163638
+    - name: model.mnn
+      url: https://www.modelscope.cn/models/bikeand/predictive-text-base-v3/resolve/master/mnn/model_int8.mnn
+      sha256: d0a6ad1a4de6c86326cc38a2983cf9250cef0aef50fb694fcf70586cafd14fb9
+      size: 39.8 MB
+      sizeBytes: 41747212
 - id: predictive-text-small
   name: 智能联想模型 small 版本
   author: Kor1
@@ -133,6 +165,38 @@ models:
       sha256: ad93348e7072e7bea501e2fe244f7935b678929770b5da2ce4884cda76b34157
       size: 22.9 MB
       sizeBytes: 23977628
+- id: predictive-text-small-v3
+  name: 智能联想模型 small v3
+  author: Kor1
+  description: 整句长尾联想效果更好（日常口语优化版）
+  category: prediction
+  size: 25.5 MB
+  type: remote
+  tags:
+  - 联想
+  - AI
+  - MNN
+  homepage: https://github.com/ximeiorg/predictive-text
+  appVersion: '>=3.6.0'
+  platforms:
+  - android
+  currentVersion: v3.0.0
+  versions:
+  - version: v3.0.0
+    date: '2026-12-19'
+    changelog: 整句长尾联想效果更好；日常口语候选更自然
+    storageDir: ''
+    files:
+    - name: vocab.json
+      url: https://www.modelscope.cn/models/bikeand/predictive-text-small-v3/resolve/master/vocab.json
+      sha256: e4767b6a160e225a1941e7352067922d075b5aba525fd19c5d81ace781bf7461
+      size: 159.8 KB
+      sizeBytes: 163638
+    - name: model.mnn
+      url: https://www.modelscope.cn/models/bikeand/predictive-text-small-v3/resolve/master/mnn/model_int8.mnn
+      sha256: 1cce5bf79e18c783c46bc4b7b7a33ba78ad3c64d0ff1562b45e5398f0aeee00d
+      size: 25.4 MB
+      sizeBytes: 26607928
 - id: x-asr-480ms-zh-en-punct-int8
   name: X-ASR 中英文语音识别（带标点，MNN）
   author: kaldi
