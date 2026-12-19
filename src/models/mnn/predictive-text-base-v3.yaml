@@ -10,7 +10,7 @@ tags:
 - AI
 - MNN
 homepage: https://github.com/ximeiorg/predictive-text
-appVersion: '>=3.6.0'
+appVersion: '>=3.7.0'
 platforms:
 - android
 currentVersion: v3.0.0
