@@ -1,0 +1,32 @@
+id: predictive-text-small-v3
+name: 智能联想模型 small v3
+author: Kor1
+description: 整句长尾联想效果更好（日常口语优化版）
+category: prediction
+size: 25.5 MB
+type: remote
+tags:
+- 联想
+- AI
+- MNN
+homepage: https://github.com/ximeiorg/predictive-text
+appVersion: '>=3.6.0'
+platforms:
+- android
+currentVersion: v3.0.0
+versions:
+- version: v3.0.0
+  date: '2026-12-19'
+  changelog: 整句长尾联想效果更好；日常口语候选更自然
+  storageDir: ''
+  files:
+  - name: vocab.json
+    url: https://www.modelscope.cn/models/bikeand/predictive-text-small-v3/resolve/master/vocab.json
+    sha256: e4767b6a160e225a1941e7352067922d075b5aba525fd19c5d81ace781bf7461
+    size: 159.8 KB
+    sizeBytes: 163638
+  - name: model.mnn
+    url: https://www.modelscope.cn/models/bikeand/predictive-text-small-v3/resolve/master/mnn/model_int8.mnn
+    sha256: 1cce5bf79e18c783c46bc4b7b7a33ba78ad3c64d0ff1562b45e5398f0aeee00d
+    size: 25.4 MB
+    sizeBytes: 26607928

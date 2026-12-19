@@ -1,0 +1,32 @@
+id: predictive-text-base-v3
+name: 智能联想模型 base v3
+author: Kor1
+description: 整句长尾联想效果更好（模型更大，适合性能更好的设备）
+category: prediction
+size: 40.0 MB
+type: remote
+tags:
+- 联想
+- AI
+- MNN
+homepage: https://github.com/ximeiorg/predictive-text
+appVersion: '>=3.6.0'
+platforms:
+- android
+currentVersion: v3.0.0
+versions:
+- version: v3.0.0
+  date: '2026-12-19'
+  changelog: 整句长尾联想效果更好；日常口语候选更自然，模型容量更大
+  storageDir: ''
+  files:
+  - name: vocab.json
+    url: https://www.modelscope.cn/models/bikeand/predictive-text-base-v3/resolve/master/vocab.json
+    sha256: e4767b6a160e225a1941e7352067922d075b5aba525fd19c5d81ace781bf7461
+    size: 159.8 KB
+    sizeBytes: 163638
+  - name: model.mnn
+    url: https://www.modelscope.cn/models/bikeand/predictive-text-base-v3/resolve/master/mnn/model_int8.mnn
+    sha256: d0a6ad1a4de6c86326cc38a2983cf9250cef0aef50fb694fcf70586cafd14fb9
+    size: 39.8 MB
+    sizeBytes: 41747212
