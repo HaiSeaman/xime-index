@@ -1,10 +1,10 @@
 # Xime 模型子索引（MNN 权重，App >= 3.6.0）
 # ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
 index_version: 1
-updated_at: '2026-12-19'
+updated_at: '2026-12-21'
 models:
 - id: ochwpro
-  name: 手写模型
+  name: 手写模型 v1
   author: Kor1
   description: 基于 Transformer 的手写文字识别模型（MNN，int8 权重量化）
   category: handwriting
@@ -35,7 +35,7 @@ models:
       size: 50.1 KB
       sizeBytes: 51317
 - id: predictive-text-base
-  name: 智能联想模型 base 版本
+  name: 智能联想模型 版本
   author: Kor1
   description: 相比 small 版本，模型更大、预测更准。基于 MNN，int8 权重量化。
   category: prediction
@@ -67,7 +67,7 @@ models:
       size: 40.9 MB
       sizeBytes: 42841884
 - id: predictive-text-base-v2
-  name: 智能联想模型 base v2（Beta）
+  name: 智能联想 base v2（Beta）
   author: Kor1
   description: Beta 版本：词表从 8k 扩到 14000（3818 单字 + 10182 整词），需要 v3.6.0-alpha.6 及以上版本支持。
   category: prediction
@@ -102,7 +102,7 @@ models:
       size: 49.6 MB
       sizeBytes: 52019212
 - id: predictive-text-base-v3
-  name: 智能联想模型 base v3
+  name: 智能联想 base v3
   author: Kor1
   description: 整句长尾联想效果更好（模型更大，适合性能更好的设备）
   category: prediction
@@ -134,7 +134,7 @@ models:
       size: 39.8 MB
       sizeBytes: 41747212
 - id: predictive-text-small
-  name: 智能联想模型 small 版本
+  name: 智能联想 small 版本
   author: Kor1
   description: 基于 MNN 的 AI 联想词预测模型，int8 权重量化
   category: prediction
@@ -166,7 +166,7 @@ models:
       size: 22.9 MB
       sizeBytes: 23977628
 - id: predictive-text-small-v3
-  name: 智能联想模型 small v3
+  name: 智能联想 small v3
   author: Kor1
   description: 整句长尾联想效果更好（日常口语优化版）
   category: prediction
@@ -246,9 +246,9 @@ models:
       size: 58.8KB
       sizeBytes: 58806
 - id: zipformer-zh-int8
-  name: 中文 Zipformer（MNN）
+  name: 简单中文语音识别
   author: kaldi
-  description: 本地语音识别模型，MNN 权重，int8 量化
+  description: 本地语音识别模型，只支持中文，基于 MNN 的 Zipformer 模型，效果一般。
   category: asr
   size: 162.8 MB
   type: remote
