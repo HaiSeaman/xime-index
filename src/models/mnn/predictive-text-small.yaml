@@ -1,5 +1,5 @@
 id: predictive-text-small
-name: 智能联想模型 small 版本
+name: 智能联想 small 版本
 author: Kor1
 description: 基于 MNN 的 AI 联想词预测模型，int8 权重量化
 category: prediction

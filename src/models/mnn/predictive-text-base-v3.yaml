@@ -1,5 +1,5 @@
 id: predictive-text-base-v3
-name: 智能联想模型 base v3
+name: 智能联想 base v3
 author: Kor1
 description: 整句长尾联想效果更好（模型更大，适合性能更好的设备）
 category: prediction

@@ -1,5 +1,5 @@
 id: ochwpro
-name: 手写模型
+name: 手写模型 v1
 author: Kor1
 description: 基于 Transformer 的手写文字识别模型（MNN，int8 权重量化）
 category: handwriting

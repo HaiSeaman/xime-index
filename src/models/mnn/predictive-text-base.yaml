@@ -1,5 +1,5 @@
 id: predictive-text-base
-name: 智能联想模型 base 版本
+name: 智能联想模型 版本
 author: Kor1
 description: 相比 small 版本，模型更大、预测更准。基于 MNN，int8 权重量化。
 category: prediction

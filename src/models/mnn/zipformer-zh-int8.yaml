@@ -1,7 +1,7 @@
 id: zipformer-zh-int8
-name: 中文 Zipformer（MNN）
+name: 简单中文语音识别
 author: kaldi
-description: 本地语音识别模型，MNN 权重，int8 量化
+description: 本地语音识别模型，只支持中文，基于 MNN 的 Zipformer 模型，效果一般。
 category: asr
 size: 171.85MB
 type: remote
