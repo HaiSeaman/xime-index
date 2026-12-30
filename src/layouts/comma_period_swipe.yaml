@@ -1,0 +1,23 @@
+id: comma_period_swipe
+name: 对称布局
+author: heyph
+description: 完全对称的极简 26 键布局：逗号句号分列空格两侧，移除底行中英键改为空格上滑切换语言；其余均为常规输入法偏好，键面清爽无冗余提示，适合习惯点按与上滑且偏好简洁界面的用户。不含配色，沿用当前主题。
+tags:
+  - 布局
+repo: https://github.com/aka-phrankie/xime-layout-comma-period-swipe
+license: MIT
+appVersion: ">=3.0.0"
+requiresSchemes: []
+cover: https://cdn.jsdelivr.net/gh/aka-phrankie/xime-layout-comma-period-swipe@3f7c63655750fb7088712bdd6cbb48eb74d8d84d/cover.jpg
+screenshots:
+  - https://cdn.jsdelivr.net/gh/aka-phrankie/xime-layout-comma-period-swipe@3f7c63655750fb7088712bdd6cbb48eb74d8d84d/screenshots/zh.jpg
+  - https://cdn.jsdelivr.net/gh/aka-phrankie/xime-layout-comma-period-swipe@3f7c63655750fb7088712bdd6cbb48eb74d8d84d/screenshots/en.jpg
+currentVersion: "1.0.0"
+versions:
+  - version: "1.0.0"
+    date: "2026-12-31"
+    changelog: 初始版本：底行 5 键完全对称（逗号/句号分列空格两侧），空格上滑切换中英文，保留常规输入法手势且键面清爽无冗余提示。
+    downloadUrl:
+      - url: https://github.com/aka-phrankie/xime-layout-comma-period-swipe/releases/download/1.0.0/xime.custom.yaml
+        sha256: "e6c26fd59c3e119431b04a6fded24748609d3cf97694cc61699f39419b55db32"
+        size: "1.8 KB"
