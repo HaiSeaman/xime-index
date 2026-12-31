@@ -1,7 +1,7 @@
 # Xime 键盘布局子索引
 # ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
 index_version: 1
-updated_at: '2026-12-26'
+updated_at: '2026-12-31'
 layouts:
 - id: adcd
   name: 字母顺序布局
@@ -163,6 +163,30 @@ layouts:
       sha256: 3727498bc94c0867affb14a4af1942572855d720a3cdbae2a93cd8ce651b4099
       size: 1.4 KB
       sizeBytes: 1478
+- id: comma_period_swipe
+  name: 对称布局
+  author: heyph
+  description: 完全对称的极简 26 键布局：逗号句号分列空格两侧，移除底行中英键改为空格上滑切换语言；其余均为常规输入法偏好，键面清爽无冗余提示，适合习惯点按与上滑且偏好简洁界面的用户。不含配色，沿用当前主题。
+  tags:
+  - 布局
+  repo: https://github.com/aka-phrankie/xime-layout-comma-period-swipe
+  license: MIT
+  appVersion: '>=3.0.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/aka-phrankie/xime-layout-comma-period-swipe@3f7c63655750fb7088712bdd6cbb48eb74d8d84d/screenshots/zh.jpg
+  - https://cdn.jsdelivr.net/gh/aka-phrankie/xime-layout-comma-period-swipe@3f7c63655750fb7088712bdd6cbb48eb74d8d84d/screenshots/en.jpg
+  cover: https://cdn.jsdelivr.net/gh/aka-phrankie/xime-layout-comma-period-swipe@3f7c63655750fb7088712bdd6cbb48eb74d8d84d/cover.jpg
+  currentVersion: 1.0.0
+  versions:
+  - version: 1.0.0
+    date: '2026-12-31'
+    changelog: 初始版本：底行 5 键完全对称（逗号/句号分列空格两侧），空格上滑切换中英文，保留常规输入法手势且键面清爽无冗余提示。
+    downloadUrl:
+    - url: https://github.com/aka-phrankie/xime-layout-comma-period-swipe/releases/download/1.0.0/xime.custom.yaml
+      sha256: e6c26fd59c3e119431b04a6fded24748609d3cf97694cc61699f39419b55db32
+      size: 1.8 KB
+      sizeBytes: 1865
 - id: fcitx5
   name: Fcitx5 风格布局
   author: Kor1
@@ -739,6 +763,7 @@ layouts:
     - url: https://cdn.jsdelivr.net/gh/cz-archive/number_rows@3ee546e083acd2e93149ed9d71388a4b3f2dd8cc/xime.custom.yaml
       sha256: 88d6e994f193a74ae8be95e134f46cbccbb39d970aed68e6e720dff560b0e271
       size: 2.5 KB
+      sizeBytes: 2591
 - id: piano
   name: 钢琴键盘
   author: Kor1
