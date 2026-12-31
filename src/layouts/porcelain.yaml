@@ -1,0 +1,29 @@
+id: porcelain
+name: "瓷白"
+author: Kor1
+description: "极简白瓷主题：白瓷平色键帽 + 墨黑字 + 钴蓝回车；内置 6 套配色（瓷白 / 青瓷 / 绯瓷 / 琥珀 / 紫釉 / 墨瓷，均含亮暗双套）；26 键底行为 [!?#, 123, 逗号, 空格, 句号, 中/英, 回车]，自带 Rubik 图标字形字体与字母上滑快捷动作；覆盖面板、九键与独立平板布局。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain/screenshots/3.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/porcelain/cover.jpg"
+currentVersion: "20261231"
+versions:
+  - version: "20261231"
+    date: "2026-12-31"
+    changelog: "首个版本：极简白瓷主题，白瓷平色键帽 + 墨黑字 + 钴蓝回车；6 套配色（瓷白 / 青瓷 / 绯瓷 / 琥珀 / 紫釉 / 墨瓷）均含亮暗双套；7 键底行、Rubik 图标字形与字母上滑快捷动作；覆盖面板、九键与平板。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/porcelain.xly
+        sha256: "99c86c0f2b542b90d6b92c9e70aadc4f859ad090052dc8d096d1c78d8360360c"
+        size: "195.1 KB"
+        sizeBytes: 199762

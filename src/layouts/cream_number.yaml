@@ -1,0 +1,27 @@
+id: cream_number
+name: "奶霜数字行"
+author: Kor1
+description: "奶霜数字行版：在 qwertyuiop 上方增加一行数字 1-0（点按上屏），字母 q-p 上滑改为上档符号 ! @ # $ % ^ & * ( )；5 行键盘纵向行距收紧至 2.5dp；沿用奶霜三套配色、圆体字、柔光背景与重绘图标。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream_number/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream_number/screenshots/1.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/cream_number/cover.jpg"
+currentVersion: "20261231"
+versions:
+  - version: "20261231"
+    date: "2026-12-31"
+    changelog: "首个版本：基于奶霜新增顶部数字行 1-0，字母 q-p 上滑改为 ! @ # $ % ^ & * ( )，26 键行距收紧至 2.5dp；三套配色与字体 / 背景 / 图标保持一致。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/cream_number.xly
+        sha256: "a5545445bfc8fb40605788ab5a69c1c22b4be01b84fd55c5793e41138b3b6fa8"
+        size: "1.0 MB"
+        sizeBytes: 1086227

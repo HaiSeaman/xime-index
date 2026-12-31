@@ -1,0 +1,30 @@
+id: cream
+name: "奶霜"
+author: Kor1
+description: "奶油圆润键帽主题：内置三套配色（蜜桃奶霜 / 墨绿岩灰 / 冰川雾蓝），均含亮暗双套；自带圆体字 PuddingPop、三套原创柔光奶霜背景图、立体三键帽 Logo 与 18 个重绘工具栏图标；?123 与回车随方案强调色变化，26 键底行重排为逗号 / 句号分列空格两侧。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/4.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/cream/cover.jpg"
+currentVersion: "20261231"
+versions:
+  - version: "20261231"
+    date: "2026-12-31"
+    changelog: "首个版本：奶油圆润键帽主题，内置蜜桃奶霜 / 墨绿岩灰 / 冰川雾蓝三套配色（均含亮暗双套）；圆体字 PuddingPop、原创柔光奶霜背景、三键帽 Logo 与重绘工具栏图标；26 键底行重排为逗号 / 句号分列空格两侧。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/cream.xly
+        sha256: "9a55f50652ddac821892a38e434f66a4ece169c3b48b06fe8314ca6721bf4547"
+        size: "1.0 MB"
+        sizeBytes: 1085836

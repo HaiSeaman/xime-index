@@ -187,6 +187,65 @@ layouts:
       sha256: e6c26fd59c3e119431b04a6fded24748609d3cf97694cc61699f39419b55db32
       size: 1.8 KB
       sizeBytes: 1865
+- id: cream
+  name: 奶霜
+  author: Kor1
+  description: 奶油圆润键帽主题：内置三套配色（蜜桃奶霜 / 墨绿岩灰 / 冰川雾蓝），均含亮暗双套；自带圆体字 PuddingPop、三套原创柔光奶霜背景图、立体三键帽
+    Logo 与 18 个重绘工具栏图标；?123 与回车随方案强调色变化，26 键底行重排为逗号 / 句号分列空格两侧。需要 v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream/screenshots/4.jpg
+  cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/cream/cover.jpg
+  currentVersion: '20261231'
+  versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: 首个版本：奶油圆润键帽主题，内置蜜桃奶霜 / 墨绿岩灰 / 冰川雾蓝三套配色（均含亮暗双套）；圆体字 PuddingPop、原创柔光奶霜背景、三键帽
+      Logo 与重绘工具栏图标；26 键底行重排为逗号 / 句号分列空格两侧。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/cream.xly
+      sha256: 9a55f50652ddac821892a38e434f66a4ece169c3b48b06fe8314ca6721bf4547
+      size: 1.0 MB
+      sizeBytes: 1085836
+- id: cream_number
+  name: 奶霜数字行
+  author: Kor1
+  description: '奶霜数字行版：在 qwertyuiop 上方增加一行数字 1-0（点按上屏），字母 q-p 上滑改为上档符号 ! @ # $ % ^
+    & * ( )；5 行键盘纵向行距收紧至 2.5dp；沿用奶霜三套配色、圆体字、柔光背景与重绘图标。需要 v3.8.0+。'
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream_number/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/cream_number/screenshots/1.jpg
+  cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/cream_number/cover.jpg
+  currentVersion: '20261231'
+  versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: '首个版本：基于奶霜新增顶部数字行 1-0，字母 q-p 上滑改为 ! @ # $ % ^ & * ( )，26 键行距收紧至 2.5dp；三套配色与字体
+      / 背景 / 图标保持一致。'
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/cream_number.xly
+      sha256: a5545445bfc8fb40605788ab5a69c1c22b4be01b84fd55c5793e41138b3b6fa8
+      size: 1.0 MB
+      sizeBytes: 1086227
 - id: fcitx5
   name: Fcitx5 风格布局
   author: Kor1
@@ -287,8 +346,17 @@ layouts:
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/frizon/screenshots/3.jpg
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/frizon/screenshots/5.jpg
   cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/frizon/cover.jpg
-  currentVersion: '20261226'
+  currentVersion: '20261231'
   versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: 键帽改为完整图片提供：重绘普通 / 功能 / 强调键帽九宫格（新增 key_special、key_accent 亮暗图），?123
+      与回车使用独立强调键帽图；key_bg_color 显式近透明。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/frizon.xly
+      sha256: 8d0646615cb253a504fbde4f2e678161271c7a012d95f34695a0328b9a76028d
+      size: 31.9 KB
+      sizeBytes: 32672
   - version: '20261226'
     date: '2026-12-26'
     changelog: 补充主题封面、横幅与平板数字 / 常用符号面板配色；重新打包。
@@ -658,8 +726,17 @@ layouts:
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/3.jpg
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/5.jpg
   cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/newyear/cover.jpg
-  currentVersion: '20261226'
+  currentVersion: '20261231'
   versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: 键帽改为完整图片提供：烘焙普通键帽并新增功能键九宫格（key_special 亮暗图），修复透明底色被按纯黑解析导致菜单栏变黑的问题并关闭额外投影；同步更新
+      2027 字标。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/newyear.xly
+      sha256: 74c75595c24181e93db5efe6851027519139a3f1d5d492a2944a855dcd91e497
+      size: 671.5 KB
+      sizeBytes: 687665
   - version: '20261226'
     date: '2026-12-26'
     changelog: 补充主题横幅、封面与平板数字 / 常用符号面板配色；重新打包。
@@ -841,6 +918,90 @@ layouts:
       sha256: 8a3c87c67328dfaeb551763fd25ebca3e71bb3438ede9e5254f251e58a571795
       size: 94.5 KB
       sizeBytes: 96742
+- id: pixel_number
+  name: 像素街机数字行
+  author: Kor1
+  description: '像素街机数字行版：在 qwertyuiop 上方增加一行数字 1-0（点按上屏），字母 q-p 上滑改为上档符号 ! @ # $ %
+    ^ & * ( )；5 行行距收紧至 2.5dp；保留像素字体、单色像素候选栏 / 功能键图标与橙红强调键，覆盖 26 键、面板、九键、笔画与手写。需要 v3.8.0+。'
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/pixel_number/screenshots/0.jpg
+  cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pixel_number/cover.jpg
+  currentVersion: '20261231'
+  versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: '首个版本：基于像素街机新增顶部数字行 1-0，字母 q-p 上滑改为 ! @ # $ % ^ & * ( )，26 键行距收紧至 2.5dp；保留像素字体、像素图标与强调键配色。'
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/pixel_number.xly
+      sha256: b2875f312419b4131f60edfe38203b05ce7f1f9ad04102278c17ca13520409f3
+      size: 94.9 KB
+      sizeBytes: 97157
+- id: porcelain
+  name: 瓷白
+  author: Kor1
+  description: 极简白瓷主题：白瓷平色键帽 + 墨黑字 + 钴蓝回车；内置 6 套配色（瓷白 / 青瓷 / 绯瓷 / 琥珀 / 紫釉 / 墨瓷，均含亮暗双套）；26
+    键底行为 [!?#, 123, 逗号, 空格, 句号, 中/英, 回车]，自带 Rubik 图标字形字体与字母上滑快捷动作；覆盖面板、九键与独立平板布局。需要
+    v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain/screenshots/3.jpg
+  cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/porcelain/cover.jpg
+  currentVersion: '20261231'
+  versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: 首个版本：极简白瓷主题，白瓷平色键帽 + 墨黑字 + 钴蓝回车；6 套配色（瓷白 / 青瓷 / 绯瓷 / 琥珀 / 紫釉 / 墨瓷）均含亮暗双套；7
+      键底行、Rubik 图标字形与字母上滑快捷动作；覆盖面板、九键与平板。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/porcelain.xly
+      sha256: 99c86c0f2b542b90d6b92c9e70aadc4f859ad090052dc8d096d1c78d8360360c
+      size: 195.1 KB
+      sizeBytes: 199762
+- id: porcelain_number
+  name: 瓷白数字行
+  author: Kor1
+  description: 瓷白数字行版：在 qwertyuiop 上方增加一行数字 1-0（点按上屏），字母保持原有符号上滑与快捷动作；保留 7 键底行与 Rubik
+    图标字形，5 行行距收紧至 2.5dp；沿用瓷白 6 套配色。需要 v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain_number/screenshots/0.jpg
+  cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/porcelain_number/cover.jpg
+  currentVersion: '20261231'
+  versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: 首个版本：基于瓷白新增顶部数字行 1-0，保留字母原有符号上滑、7 键底行与 Rubik 图标字形，26 键行距收紧至 2.5dp；6
+      套配色保持一致。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/porcelain_number.xly
+      sha256: 104ef1f8c92ae7bf9fc61eda94f169385fbf8d5fe91ba64bbd3fd3350b4b8c75
+      size: 195.3 KB
+      sizeBytes: 199994
 - id: pudding
   name: 焦糖布丁
   author: Kor1
@@ -909,6 +1070,33 @@ layouts:
       sha256: 18783a2c64b5351c34240ca667d805dd0953cbfd081a5129765b636458ac18af
       size: 8.6 KB
       sizeBytes: 8812
+- id: redline
+  name: 红线终端
+  author: Kor1
+  description: 红线终端主题：工业诊断终端风，白纸 / 黑底网格背景 + 信号红功能键；原创技术雷达、斜纹与警示条纹背景，/// A-17 字标 Logo；键帽全部由九宫格图片提供，黑底候选栏白字红选中；亮暗双套。需要
+    v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/redline/screenshots/0.jpg
+  cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/redline/cover.jpg
+  currentVersion: '20261231'
+  versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: 首个版本：工业诊断终端风主题，白纸 / 黑底网格背景与信号红功能键，原创技术雷达 / 斜纹 / 警示条纹背景，/// A-17 字标
+      Logo；键帽全部由九宫格图片提供，候选栏黑底白字红选中；亮暗双套。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/redline.xly
+      sha256: a82321682b053a64443933ce0108c6e577dabe766a887c803c928e5228865384
+      size: 291.6 KB
+      sizeBytes: 298564
 - id: snow
   name: 初雪
   author: Kor1
@@ -1004,8 +1192,17 @@ layouts:
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/stitch/screenshots/3.jpg
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/stitch/screenshots/5.jpg
   cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/stitch/cover.jpg
-  currentVersion: '20261226'
+  currentVersion: '20261231'
   versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: 键帽改为完整图片提供：重绘普通 / 功能 / 强调键帽九宫格（新增 key_special、key_accent 亮暗图），?123
+      与回车使用独立强调键帽图；key_bg_color 显式近透明。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/stitch.xly
+      sha256: cc4da994922c0ebe10b05da9f171698a6cbc61941af1fea0b8aa0af4b5d710fc
+      size: 417.9 KB
+      sizeBytes: 427956
   - version: '20261226'
     date: '2026-12-26'
     changelog: 补充主题横幅、封面与平板数字 / 常用符号面板配色；重新打包。
@@ -1124,8 +1321,17 @@ layouts:
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/wind/screenshots/3.jpg
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/wind/screenshots/5.jpg
   cover: https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/wind/cover.jpg
-  currentVersion: '20261226'
+  currentVersion: '20261231'
   versions:
+  - version: '20261231'
+    date: '2026-12-31'
+    changelog: 键帽改为完整图片提供：重绘普通 / 功能 / 强调键帽九宫格（新增 key_special、key_accent 亮暗图），?123
+      与回车使用独立强调键帽图；key_bg_color 显式近透明。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/wind.xly
+      sha256: cddae5dac75cb59c78a7c48bd6efcd4c433a8c3b866fd76e3cdf5142ea5f5079
+      size: 309.3 KB
+      sizeBytes: 316756
   - version: '20261226'
     date: '2026-12-26'
     changelog: 补充主题横幅、封面与平板数字 / 常用符号面板配色；重新打包。

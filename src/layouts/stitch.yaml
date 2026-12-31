@@ -18,8 +18,16 @@ screenshots:
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/stitch/screenshots/3.jpg
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/stitch/screenshots/5.jpg
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/stitch/cover.jpg"
-currentVersion: "20261226"
+currentVersion: "20261231"
 versions:
+  - version: "20261231"
+    date: "2026-12-31"
+    changelog: "键帽改为完整图片提供：重绘普通 / 功能 / 强调键帽九宫格（新增 key_special、key_accent 亮暗图），?123 与回车使用独立强调键帽图；key_bg_color 显式近透明。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/stitch.xly
+        sha256: "cc4da994922c0ebe10b05da9f171698a6cbc61941af1fea0b8aa0af4b5d710fc"
+        size: "417.9 KB"
+        sizeBytes: 427956
   - version: "20261226"
     date: "2026-12-26"
     changelog: "补充主题横幅、封面与平板数字 / 常用符号面板配色；重新打包。"

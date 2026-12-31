@@ -1,0 +1,26 @@
+id: porcelain_number
+name: "瓷白数字行"
+author: Kor1
+description: "瓷白数字行版：在 qwertyuiop 上方增加一行数字 1-0（点按上屏），字母保持原有符号上滑与快捷动作；保留 7 键底行与 Rubik 图标字形，5 行行距收紧至 2.5dp；沿用瓷白 6 套配色。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/porcelain_number/screenshots/0.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/porcelain_number/cover.jpg"
+currentVersion: "20261231"
+versions:
+  - version: "20261231"
+    date: "2026-12-31"
+    changelog: "首个版本：基于瓷白新增顶部数字行 1-0，保留字母原有符号上滑、7 键底行与 Rubik 图标字形，26 键行距收紧至 2.5dp；6 套配色保持一致。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/porcelain_number.xly
+        sha256: "104ef1f8c92ae7bf9fc61eda94f169385fbf8d5fe91ba64bbd3fd3350b4b8c75"
+        size: "195.3 KB"
+        sizeBytes: 199994

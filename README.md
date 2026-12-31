@@ -131,6 +131,8 @@ Android 商店不会展示；Android 端的 sherpa-onnx 模型目前没写 `plat
 | `christmas` | 圣诞颂 | Kor1 | 布局, 全键盘, 配色 | >=3.7.0 |
 | `colorful` | 彩色斜向彩虹 | Kor1 | 布局, 全键盘, 配色 | >=3.7.0 |
 | `comma_period` | 逗号句号分开布局 | Kor1 | 布局, 全键盘 | >=3.0.0 |
+| `cream` | 奶霜 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `cream_number` | 奶霜数字行 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
 | `fcitx5` | Fcitx5 风格布局 | Kor1 | 布局, 全键盘, 配色 | >=3.5.0 |
 | `flypy` | 小鹤双拼带韵母 | Kor1 | 布局, 全键盘 | >=3.0.0 |
 | `frizon` | FRIZON | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
@@ -147,8 +149,12 @@ Android 商店不会展示；Android 端的 sherpa-onnx 模型目前没写 `plat
 | `number_rows` | 数字行 | Kor1 | 布局, 全键盘 | >=3.0.0 |
 | `piano` | 钢琴键盘 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
 | `pixel` | 像素街机 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `pixel_number` | 像素街机数字行 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `porcelain` | 瓷白 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `porcelain_number` | 瓷白数字行 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
 | `pudding` | 焦糖布丁 | Kor1 | 布局, 全键盘, 配色, 甜品 | >=3.8.0 |
 | `qq_pinyin` | QQ拼音版布局 | YeJing22 | 布局, 快捷键 | >=3.3.0 |
+| `redline` | 红线终端 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
 | `snow` | 初雪 | Kor1 | 布局, 全键盘, 配色, 冬季 | >=3.8.0 |
 | `sougou` | 搜狗输入法风格布局 | Kor1 | 布局, 全键盘, 配色 | >=3.5.0 |
 | `stitch` | 十字绣 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |

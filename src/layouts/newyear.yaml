@@ -18,8 +18,16 @@ screenshots:
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/3.jpg
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/5.jpg
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/newyear/cover.jpg"
-currentVersion: "20261226"
+currentVersion: "20261231"
 versions:
+  - version: "20261231"
+    date: "2026-12-31"
+    changelog: "键帽改为完整图片提供：烘焙普通键帽并新增功能键九宫格（key_special 亮暗图），修复透明底色被按纯黑解析导致菜单栏变黑的问题并关闭额外投影；同步更新 2027 字标。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/newyear.xly
+        sha256: "74c75595c24181e93db5efe6851027519139a3f1d5d492a2944a855dcd91e497"
+        size: "671.5 KB"
+        sizeBytes: 687665
   - version: "20261226"
     date: "2026-12-26"
     changelog: "补充主题横幅、封面与平板数字 / 常用符号面板配色；重新打包。"

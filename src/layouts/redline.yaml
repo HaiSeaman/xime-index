@@ -1,0 +1,26 @@
+id: redline
+name: "红线终端"
+author: Kor1
+description: "红线终端主题：工业诊断终端风，白纸 / 黑底网格背景 + 信号红功能键；原创技术雷达、斜纹与警示条纹背景，/// A-17 字标 Logo；键帽全部由九宫格图片提供，黑底候选栏白字红选中；亮暗双套。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261231/redline/screenshots/0.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/redline/cover.jpg"
+currentVersion: "20261231"
+versions:
+  - version: "20261231"
+    date: "2026-12-31"
+    changelog: "首个版本：工业诊断终端风主题，白纸 / 黑底网格背景与信号红功能键，原创技术雷达 / 斜纹 / 警示条纹背景，/// A-17 字标 Logo；键帽全部由九宫格图片提供，候选栏黑底白字红选中；亮暗双套。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261231/redline.xly
+        sha256: "a82321682b053a64443933ce0108c6e577dabe766a887c803c928e5228865384"
+        size: "291.6 KB"
+        sizeBytes: 298564
