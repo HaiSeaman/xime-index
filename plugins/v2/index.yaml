@@ -3,6 +3,40 @@
 index_version: 2
 updated_at: '2026-12-31'
 plugins:
+- id: com.haiseaman.xime.plugin.funasr_asr_custom
+  name: 阿里百炼 FunAsr（增强版）
+  author: HaiSeaman
+  description: 自用增强版：阿里百炼千问 3.1 在线语音识别，支持官方参数设置与个人词库热词。使用阿里云控制台获取的 API Key
+  type: remote
+  tags:
+  - 语音
+  - ASR
+  pluginType: speech
+  icon: 🎤
+  activation: single
+  minHostVersion: 3.0.0
+  platforms:
+  - android
+  capabilities:
+    speech:
+      inputMode: streaming
+      supportsPartialResults: true
+  network:
+    hosts:
+    - dashscope.aliyuncs.com
+  homepage: https://github.com/HaiSeaman/Xime
+  license: GPL-3.0
+  appVersion: '>=3.0.0'
+  currentVersion: 1.0.1
+  versions:
+  - version: 1.0.1
+    date: '2026-12-22'
+    changelog: 初始发布：千问 3.1 增强版，支持 3.1 流式/消息式模型全部官方参数与个人词典热词
+    downloadUrl:
+    - url: https://github.com/HaiSeaman/Xime/releases/download/funasr-asr-v1.0.1/funasr-asr-1.0.1.xipk
+      size: 12.4 KB
+      sha256: 4626b24b813d256002caac7dcbb3aecea92bcb0a36c395a39256eab8ba281d69
+      sizeBytes: 12658
 - id: com.haiseaman.xime.plugin.tencent_asr_custom
   name: 腾讯云混元 ASR（增强版）
   author: HaiSeaman
@@ -38,6 +72,41 @@ plugins:
       size: 14.4 KB
       sha256: 7de82f5a7eb172c58f33c3b8ffa078bd35cd746aa1e764534dbc62e55c8c81c0
       sizeBytes: 14712
+- id: com.haiseaman.xime.plugin.volc_asr_custom
+  name: 火山引擎流式语音识别（增强版）
+  author: HaiSeaman
+  description: 自用增强版：豆包实时语音识别（新版 Realtime 协议），支持延迟档位、停顿断句、个人词库热词。使用火山引擎控制台获取的 API
+    Key
+  type: remote
+  tags:
+  - 语音
+  - ASR
+  pluginType: speech
+  icon: 🎙️
+  activation: single
+  minHostVersion: 3.0.0
+  platforms:
+  - android
+  capabilities:
+    speech:
+      inputMode: streaming
+      supportsPartialResults: true
+  network:
+    hosts:
+    - openspeech.bytedance.com
+  homepage: https://github.com/HaiSeaman/Xime
+  license: GPL-3.0
+  appVersion: '>=3.0.0'
+  currentVersion: 1.0.1
+  versions:
+  - version: 1.0.1
+    date: '2026-12-22'
+    changelog: 初始发布：豆包新版 Realtime 协议增强版，支持延迟档位、停顿断句与个人词典热词
+    downloadUrl:
+    - url: https://github.com/HaiSeaman/Xime/releases/download/volc-asr-v1.0.1/volc-asr-1.0.1.xipk
+      size: 10.1 KB
+      sha256: ae6f0c0c5723a589b54969adf1308912cc36b892f343c52182b7569038750129
+      sizeBytes: 10356
 - id: com.kingzcheung.xime.plugin.ai_reply
   name: AI 智能回复
   author: Xime
